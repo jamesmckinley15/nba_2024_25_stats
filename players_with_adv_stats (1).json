@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "name": "LeBron James",
+    "team": "Los Angeles Lakers",
+    "basic_stats": {
+      "pts": 25.8,
+      "reb": 7.9,
+      "ast": 10.2,
+      "stl": 1.2,
+      "blk": 0.6,
+      "turnover": 3.4,
+      "fgm": 9.4,
+      "fga": 18.2,
+      "fg3m": 2.1,
+      "fta": 5.6
+    },
+    "advanced_stats": {
+      "ast_to_turnover": 3.0,
+      "efg_pct": 0.52,
+      "ts_pct": 0.59
+    }
+  },
+  {
+    "id": 2,
+    "name": "Stephen Curry",
+    "team": "Golden State Warriors",
+    "basic_stats": {
+      "pts": 30.1,
+      "reb": 5.4,
+      "ast": 6.3,
+      "stl": 1.5,
+      "blk": 0.2,
+      "turnover": 3.1,
+      "fgm": 11.0,
+      "fga": 21.5,
+      "fg3m": 5.2,
+      "fta": 4.2
+    },
+    "advanced_stats": {
+      "ast_to_turnover": 2.03,
+      "efg_pct": 0.595,
+      "ts_pct": 0.625
+    }
+  }
+]
